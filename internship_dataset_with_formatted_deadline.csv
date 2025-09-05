@@ -1,0 +1,101 @@
+Company_ID,Company_Name,Sector,Skill,Location,Mode_of_Internship,Internship_Type,Soft_Skill,Hard_Skill,Stipend,Deadline
+C001,Bharat Ventures,HR,Recruitment,NCR,Offline,Part time,Recruitment,,22000,24/11/2025
+C002,Rudra Creative Enterprises,Finance,Excel,Hyderabad,Online,Part time,,Excel,24500,14/10/2025
+C003,Strategic Labs Industries,IT,Cloud Computing,NCR,Offline,Full time,,Cloud Computing,22000,23/09/2025
+C004,Zenith Informatics,HR,Recruitment,Pune,Online,Part time,Recruitment,,18000,29/11/2025
+C005,Apex Ventures Pvt. Ltd.,IT,SQL,Chennai,Offline,Part time,,SQL,39000,20/10/2025
+C006,Pinnacle Systems LLP,Management,Strategic Planning,Chennai,Online,Full time,Strategic Planning,,50500,20/11/2025
+C007,Premier Analytics Inc.,Consulting,Problem Solving,NCR,Offline,Full time,Problem Solving,,17000,24/11/2025
+C008,Dhruva Creative Solutions,Medicine,Medical Research,Bangalore,Offline,Full time,,Medical Research,39000,29/09/2025
+C009,Omkar Systems,Medicine,Data Recording,Mumbai,Hybrid,Part time,,Data Recording,8500,16/09/2025
+C010,Mudra Technologies,Finance,Financial Analysis,Pune,Online,Full time,,Financial Analysis,30500,10/11/2025
+C011,Jeevan Apex Ventures,Management,Leadership,Bangalore,Hybrid,Part time,Leadership,,29500,23/11/2025
+C012,Zenith Ventures,HR,Recruitment,Gurugram,Online,Full time,Recruitment,,39500,02/10/2025
+C013,Creative Technologies Group,IT,Cloud Computing,NCR,Online,Part time,,Cloud Computing,29000,30/11/2025
+C014,Creative Solutions Pvt. Ltd.,IT,SQL,NCR,Online,Part time,,SQL,52000,23/11/2025
+C015,Apex Systems Inc.,HR,Onboarding,Bangalore,Hybrid,Full time,Onboarding,,52500,25/09/2025
+C016,Aarav Systems,Consulting,Problem Solving,Delhi,Online,Full time,Problem Solving,,48000,06/10/2025
+C017,Creative Analytics Pvt. Ltd.,Medicine,Patient Care,Hyderabad,Online,Part time,,Patient Care,46000,06/10/2025
+C018,Dhruva Consulting,Sales,Lead Generation,Gurugram,Offline,Part time,Lead Generation,,11500,06/12/2025
+C019,Mudra Premier Technologies,HR,Recruitment,Gurugram,Offline,Part time,Recruitment,,10500,17/12/2025
+C020,Zenith Premier Informatics,IT,Cloud Computing,Mumbai,Offline,Part time,,Cloud Computing,26500,04/10/2025
+C021,Strategic Analytics LLP,Management,Project Management,Gurugram,Hybrid,Full time,Project Management,,43500,27/09/2025
+C022,Omkar Strategic Labs,Medicine,Medical Research,Hyderabad,Hybrid,Full time,,Medical Research,7000,27/09/2025
+C023,Jeevan Strategic Systems,Sales,Negotiation,Mumbai,Offline,Part time,Negotiation,,44000,09/11/2025
+C024,Surya Pinnacle Digital,IT,Cloud Computing,Bangalore,Offline,Full time,,Cloud Computing,12000,07/12/2025
+C025,Infinite Ventures LLP,Management,Strategic Planning,Bangalore,Online,Full time,Strategic Planning,,49000,07/11/2025
+C026,Mudra Informatics,Sales,Lead Generation,NCR,Online,Part time,Lead Generation,,44000,30/09/2025
+C027,Kaveri Digital,Management,Strategic Planning,Mumbai,Online,Part time,Strategic Planning,,14000,16/11/2025
+C028,Innovative Informatics Pvt. Ltd.,Consulting,Data Analysis,Chennai,Online,Full time,,Data Analysis,34000,24/11/2025
+C029,Zenith Analytics,Management,Project Management,Chennai,Offline,Full time,Project Management,,50500,16/10/2025
+C030,Veda Ventures,Management,Project Management,Pune,Offline,Full time,Project Management,,39500,18/10/2025
+C031,Strategic Systems Inc.,IT,Cloud Computing,Hyderabad,Hybrid,Part time,,Cloud Computing,6500,30/10/2025
+C032,Creative Analytics Industries,HR,Recruitment,Gurugram,Hybrid,Part time,Recruitment,,53500,26/10/2025
+C033,Innovative Informatics Corporation,Medicine,Medical Research,Hyderabad,Offline,Part time,,Medical Research,13000,10/10/2025
+C034,Jeevan Apex Systems,HR,Onboarding,Delhi,Offline,Part time,Onboarding,,21500,15/10/2025
+C035,Dhruva Solutions,Finance,Financial Analysis,Bangalore,Hybrid,Part time,,Financial Analysis,26500,25/10/2025
+C036,Mudra Apex Consulting,IT,SQL,Chennai,Online,Full time,,SQL,11500,28/09/2025
+C037,Bharat Enterprises,HR,Recruitment,Bangalore,Hybrid,Full time,Recruitment,,41000,17/12/2025
+C038,Veda Infinite Ventures,HR,Onboarding,Chennai,Online,Full time,Onboarding,,29500,14/11/2025
+C039,Zenith Creative Analytics,Consulting,Client Management,Bangalore,Offline,Part time,Client Management,,25500,06/10/2025
+C040,Zenith NextGen Ventures,Management,Strategic Planning,Delhi,Offline,Part time,Strategic Planning,,42000,15/09/2025
+C041,Rudra Enterprises,Medicine,Medical Research,Gurugram,Hybrid,Full time,,Medical Research,50500,14/11/2025
+C042,Strategic Enterprises Pvt. Ltd.,Management,Project Management,Delhi,Online,Part time,Project Management,,11500,19/12/2025
+C043,Rudra Dynamic Solutions,IT,Cloud Computing,Hyderabad,Online,Part time,,Cloud Computing,5000,23/11/2025
+C044,NextGen Ventures LLP,Management,Strategic Planning,Mumbai,Hybrid,Part time,Strategic Planning,,33000,27/11/2025
+C045,Premier Informatics Pvt. Ltd.,Medicine,Medical Research,Bangalore,Hybrid,Part time,,Medical Research,14000,12/12/2025
+C046,Aarav Global Systems,Sales,Communication,Gurugram,Online,Full time,Communication,,42500,16/12/2025
+C047,Bharat Premier Enterprises,Medicine,Data Recording,Mumbai,Hybrid,Full time,,Data Recording,29000,05/11/2025
+C048,Zenith Enterprises,Finance,Financial Analysis,Mumbai,Online,Full time,,Financial Analysis,31000,18/11/2025
+C049,Surya Digital,HR,Onboarding,Pune,Hybrid,Part time,Onboarding,,29500,09/10/2025
+C050,Omkar Strategic Ventures,Management,Leadership,Gurugram,Online,Part time,Leadership,,38500,05/12/2025
+C051,Creative Enterprises Industries,HR,Recruitment,Gurugram,Hybrid,Part time,Recruitment,,44000,16/11/2025
+C052,NextGen Digital Inc.,Consulting,Client Management,Pune,Online,Full time,Client Management,,35500,15/10/2025
+C053,Rudra Systems,IT,Cloud Computing,Gurugram,Online,Part time,,Cloud Computing,49000,17/10/2025
+C054,Dhruva Creative Analytics,Management,Leadership,Pune,Online,Full time,Leadership,,6000,24/09/2025
+C055,Omkar Ventures,Sales,Lead Generation,Gurugram,Online,Part time,Lead Generation,,48000,17/09/2025
+C056,Dynamic Solutions Group,Sales,Lead Generation,NCR,Online,Part time,Lead Generation,,25500,03/10/2025
+C057,Rudra Pinnacle Systems,Medicine,Data Recording,NCR,Hybrid,Part time,,Data Recording,38500,30/11/2025
+C058,Aarav Pinnacle Systems,IT,SQL,NCR,Hybrid,Full time,,SQL,12500,17/10/2025
+C059,Veda Technologies,Management,Strategic Planning,Bangalore,Hybrid,Part time,Strategic Planning,,14000,09/11/2025
+C060,Global Systems Corporation,Finance,Accounting,Bangalore,Hybrid,Full time,,Accounting,33000,03/10/2025
+C061,Jeevan Ventures,Management,Leadership,Mumbai,Hybrid,Full time,Leadership,,19000,19/10/2025
+C062,Premier Technologies LLP,HR,Recruitment,NCR,Online,Full time,Recruitment,,54000,11/10/2025
+C063,Global Digital Group,Sales,Negotiation,Mumbai,Online,Full time,Negotiation,,32500,23/10/2025
+C064,Omkar Creative Systems,Consulting,Data Analysis,Gurugram,Hybrid,Full time,,Data Analysis,54500,19/09/2025
+C065,Indus NextGen Analytics,Medicine,Data Recording,NCR,Hybrid,Part time,,Data Recording,29000,23/09/2025
+C066,Bharat Innovative Ventures,IT,SQL,Bangalore,Offline,Full time,,SQL,15000,18/09/2025
+C067,Innovative Ventures Pvt. Ltd.,HR,Employee Relations,Chennai,Offline,Full time,Employee Relations,,22000,20/10/2025
+C068,Veda Strategic Analytics,IT,SQL,Bangalore,Offline,Full time,,SQL,12000,26/11/2025
+C069,Omkar Labs,Management,Leadership,Chennai,Hybrid,Full time,Leadership,,54500,25/09/2025
+C070,Veda Informatics,Medicine,Medical Research,Bangalore,Offline,Full time,,Medical Research,21500,02/10/2025
+C071,Pinnacle Systems Inc.,HR,Onboarding,Hyderabad,Hybrid,Part time,Onboarding,,53000,07/11/2025
+C072,Kaveri NextGen Digital,Consulting,Problem Solving,Hyderabad,Offline,Full time,Problem Solving,,34000,01/10/2025
+C073,NextGen Analytics Pvt. Ltd.,Medicine,Data Recording,Bangalore,Online,Full time,,Data Recording,32000,08/11/2025
+C074,Surya Creative Technologies,Consulting,Data Analysis,Bangalore,Offline,Part time,,Data Analysis,52000,20/10/2025
+C075,Veda Innovative Informatics,Sales,Negotiation,Chennai,Hybrid,Full time,Negotiation,,19500,30/09/2025
+C076,Mudra Consulting,Finance,Accounting,Mumbai,Offline,Full time,,Accounting,17500,21/10/2025
+C077,Apex Consulting LLP,Finance,Accounting,Bangalore,Hybrid,Full time,,Accounting,36000,13/10/2025
+C078,Zenith Strategic Enterprises,HR,Recruitment,Gurugram,Online,Part time,Recruitment,,51500,17/11/2025
+C079,Creative Systems Corporation,Management,Leadership,Mumbai,Offline,Full time,Leadership,,52000,10/11/2025
+C080,Surya Technologies,HR,Onboarding,Bangalore,Online,Part time,Onboarding,,51500,18/10/2025
+C081,Jeevan Systems,IT,Python,Pune,Online,Part time,,Python,45000,02/12/2025
+C082,Indus Global Digital,Management,Project Management,Delhi,Hybrid,Full time,Project Management,,48000,05/12/2025
+C083,Premier Enterprises Inc.,HR,Onboarding,Mumbai,Offline,Full time,Onboarding,,34000,17/12/2025
+C084,Zenith Premier Analytics,HR,Recruitment,Chennai,Offline,Full time,Recruitment,,51000,24/10/2025
+C085,Dhruva Apex Consulting,Consulting,Client Management,Delhi,Hybrid,Full time,Client Management,,23500,20/10/2025
+C086,Veda Analytics,Finance,Excel,Hyderabad,Offline,Full time,,Excel,14500,29/10/2025
+C087,Rudra Solutions,Finance,Excel,Mumbai,Hybrid,Part time,,Excel,39500,24/11/2025
+C088,Zenith Dynamic Ventures,HR,Recruitment,Mumbai,Hybrid,Part time,Recruitment,,52500,19/10/2025
+C089,Veda Premier Technologies,Sales,Negotiation,Hyderabad,Online,Part time,Negotiation,,35000,25/09/2025
+C090,Strategic Ventures Pvt. Ltd.,IT,Python,Delhi,Online,Part time,,Python,6000,20/10/2025
+C091,Dynamic Ventures Pvt. Ltd.,Medicine,Data Recording,Mumbai,Offline,Full time,,Data Recording,50500,26/11/2025
+C092,Dhruva Analytics,Consulting,Data Analysis,Hyderabad,Offline,Part time,,Data Analysis,52000,02/10/2025
+C093,Pinnacle Digital Pvt. Ltd.,Management,Project Management,Mumbai,Hybrid,Full time,Project Management,,49000,24/10/2025
+C094,Premier Technologies Corporation,Management,Project Management,Bangalore,Online,Part time,Project Management,,12500,04/10/2025
+C095,Indus Digital,IT,SQL,Mumbai,Online,Part time,,SQL,17000,07/12/2025
+C096,Indus Analytics,Sales,Communication,Bangalore,Hybrid,Full time,Communication,,19500,03/12/2025
+C097,Apex Consulting Pvt. Ltd.,Management,Leadership,NCR,Online,Part time,Leadership,,52500,13/10/2025
+C098,Mudra Innovative Informatics,Management,Leadership,NCR,Online,Part time,Leadership,,43500,20/09/2025
+C099,,Medicine,Patient Care,Hyderabad,Online,Full time,,Patient Care,5000,25/10/2025
+C100,,Medicine,Medical Research,Bangalore,Offline,Part time,,Medical Research,7500,13/10/2025
